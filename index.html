@@ -1079,21 +1079,21 @@ heroPts[heroPts.length-1].y=STATS.annee.pct;
 })();
 /* ===== Podiums réseau : données des autres commerciaux (tableau réseau) + MES compteurs à moi =====
    Mettre à jour RESEAU à chaque nouveau tableau (ma propre ligne est ignorée : ce sont mes compteurs qui comptent). */
-const RESEAU={date:"17/11 (W47 en cours)", final:false, ratioMoi:44,
+const RESEAU={date:"27/11 (W48)", final:false, ratioMoi:44,
   me:{mois:[25,19], chal:[40,38]},   /* utilisé seulement si final:true (mois clos) — sinon mes compteurs en direct */
   subvMois:{label:"octobre", ventes:salesOct, reseau:26.5},
   reps:[
-  /* TABLEAU RÉSEAU NOVEMBRE (W45–W47) — nom, novembre [ventes,obj], challenge nov-déc [ventes,obj], année [ventes,obj], ratio V/R1 cumul % */
-  ["Franck Abgrall",[6,17],[6,17],[116,165],37], ["Pascal Clivio",[3,17],[3,17],[108,176],32],
-  ["Cyrille Mongin",[8,17],[8,17],[161,168],41], ["Didier Milson",[6,16],[6,16],[163,171],41],
-  ["Fabrice Leroy",[5,17],[5,17],[110,172],40], ["Vincent Bergey",[4,15],[4,15],[117,177],42],
-  ["Jean Louis Amar",[1,17],[1,17],[89,167],30], ["Patrice Arnal",[5,17],[5,17],[99,180],29],
-  ["Valérie Bauge",[5,14],[5,14],[81,160],28], ["David Puchois",[12,17],[12,17],[162,167],46],
-  ["Safia Mehaya",[6,17],[6,17],[69,140],33], ["Elizabeth Bonnot",[3,17],[3,17],[101,170],30],
-  ["Guillaume Dubuisson",[9,15],[9,15],[168,163],50], ["Yoann Granger",[1,15],[1,15],[100,171],31],
-  ["Simon Pagnoni",[3,15],[3,15],[98,171],34], ["Jerome Gatien",[3,15],[3,15],[77,163],34],
-  ["Romain Manci",[3,15],[3,15],[98,168],42], ["Bakhti Rouahi",[6,17],[6,17],[133,167],45],
-  ["Julien Legay",[1,17],[1,17],[77,179],25]
+  /* TABLEAU RÉSEAU NOVEMBRE (W45–W48) — nom, novembre [ventes,obj], challenge nov-déc [ventes,obj], année [ventes,obj], ratio V/R1 cumul % */
+  ["Franck Abgrall",[12,17],[12,17],[122,165],38], ["Pascal Clivio",[6,17],[6,17],[111,176],32],
+  ["Cyrille Mongin",[14,17],[14,17],[167,168],41], ["Didier Milson",[12,16],[12,16],[169,171],42],
+  ["Fabrice Leroy",[10,17],[10,17],[115,172],40], ["Vincent Bergey",[8,15],[8,15],[121,177],42],
+  ["Jean Louis Amar",[8,17],[8,17],[96,167],32], ["Patrice Arnal",[7,17],[7,17],[101,180],29],
+  ["Valérie Bauge",[7,14],[7,14],[83,160],29], ["David Puchois",[16,17],[16,17],[166,167],46],
+  ["Safia Mehaya",[12,17],[12,17],[75,140],35], ["Elizabeth Bonnot",[7,17],[7,17],[105,170],30],
+  ["Guillaume Dubuisson",[15,15],[15,15],[174,163],50], ["Yoann Granger",[4,15],[4,15],[103,171],31],
+  ["Simon Pagnoni",[8,15],[8,15],[103,171],35], ["Jerome Gatien",[4,15],[4,15],[78,163],33],
+  ["Romain Manci",[7,15],[7,15],[102,168],42], ["Bakhti Rouahi",[11,17],[11,17],[138,167],45],
+  ["Julien Legay",[2,17],[2,17],[78,179],24]
 ]};
 (function renderPodiums(){
   document.querySelectorAll(".res-date").forEach(n=>n.textContent=RESEAU.date);
