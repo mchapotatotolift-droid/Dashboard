@@ -454,10 +454,10 @@
   .px-ref tbody th{text-align:left; font-weight:700; color:var(--ink);}
   .px-ref td.ok{color:var(--green); font-weight:700;} .px-ref td.ko{color:var(--amber); font-weight:700;}
   .px-split{display:flex; height:8px; border-radius:4px; overflow:hidden; gap:2px;}
-  .px-split i{display:block; height:100%;} .px-split .smart{background:var(--cyan);} .px-split .line{background:var(--purple);}
+  .px-split i{display:block; height:100%;} .px-split .smart{background:var(--cyan);} .px-split .line{background:var(--purple);} .px-split .two{background:var(--amber);}
   .px-leg{display:flex; justify-content:space-between; font-size:11.5px; color:var(--muted); margin:6px 0 12px;}
   .px-leg b{display:inline-block; width:8px; height:8px; border-radius:50%; margin-right:6px; vertical-align:0;}
-  .px-leg b.smart{background:var(--cyan);} .px-leg b.line{background:var(--purple);}
+  .px-leg b.smart{background:var(--cyan);} .px-leg b.line{background:var(--purple);} .px-leg b.two{background:var(--amber);}
   @media (max-width:430px){ .px-val{font-size:25px;} .rm-big{font-size:38px;} }
 
   /* ============ V.10 — Grille bento (tuiles façon Apple) ============ */
@@ -605,7 +605,7 @@
       <div class="titles">
         <h1>Bilan Commercial</h1>
         <h2>Mickael Chapotat</h2>
-        <p>Suivi des performances — <b>Mois en cours : Novembre 2026 · Historique 2021-2025</b></p>
+        <p>Suivi des performances — <b>Mois en cours : Décembre 2026 · Historique 2021-2025</b></p>
       </div>
     </div>
   </header>
@@ -638,14 +638,14 @@
 
   <!-- ============ LANE 1 : MOIS EN COURS ============ -->
   <section class="lane l-month" id="sec-mois">
-    <div class="lane-h"><div class="num-step">1</div><div class="ttl">Où j'en suis ce mois-ci</div><div class="desc">Novembre 2026 · actualisé chaque semaine</div></div>
+    <div class="lane-h"><div class="num-step">1</div><div class="ttl">Où j'en suis ce mois-ci</div><div class="desc">Décembre 2026 · actualisé chaque semaine</div></div>
 
     <div class="lane-body-wrap"><div class="lane-body-in">
     <div class="bento">
       <!-- ventes du mois -->
       <div class="tile w4 reveal" id="current">
         <div class="panel-h">
-          <span class="dot"></span><h3>Mois en cours — Novembre</h3>
+          <span class="dot"></span><h3>Mois en cours — Décembre</h3>
           <span class="live-badge">● EN COURS</span>
           <span class="end" id="weekInfo"></span>
         </div>
@@ -663,8 +663,8 @@
 
       <!-- podium du mois -->
       <div class="pod card reveal tile w2" id="pod-month">
-        <div class="pod-t"><svg class="i"><use href="#i-calendar"/></svg>Podium du mois — Novembre</div>
-        <div class="pod-s">% objectif novembre · réseau au <span class="res-date"></span> · toi en direct</div>
+        <div class="pod-t"><svg class="i"><use href="#i-calendar"/></svg>Podium du mois — Novembre (clos)</div>
+        <div class="pod-s">% objectif novembre · tableau réseau du <span class="res-date"></span> (final à venir) · toi : 12/12</div>
         <div class="pod-row" data-podium="mois"></div>
         <div class="pod-me"></div>
       </div>
@@ -676,20 +676,20 @@
         </div>
 
       <div class="pod-mini tile w3 reveal">
-          <div class="r1r2-title"><svg class="i"><use href="#i-pen"/></svg>Signatures — Novembre</div>
+          <div class="r1r2-title"><svg class="i"><use href="#i-pen"/></svg>Signatures — Décembre</div>
           <div id="r1r2Mois"></div>
       </div>
       <div class="pod-mini tile w3 reveal">
-          <div class="r1r2-title"><svg class="i"><use href="#i-flag"/></svg>Rythme du mois — Novembre</div>
+          <div class="r1r2-title"><svg class="i"><use href="#i-flag"/></svg>Rythme du mois — Décembre</div>
           <div id="rythmeBox"></div>
       </div>
       <!-- V.11 : remise moyenne + prix moyen HT par modèle -->
       <div class="pod-mini tile w3 reveal">
-          <div class="r1r2-title"><svg class="i"><use href="#i-pie"/></svg>Taux de remise moyen — Novembre</div>
+          <div class="r1r2-title"><svg class="i"><use href="#i-pie"/></svg>Taux de remise moyen — Décembre</div>
           <div id="remiseBox"></div>
       </div>
       <div class="pod-mini tile w3 reveal">
-          <div class="r1r2-title"><svg class="i"><use href="#i-cart"/></svg>Prix moyen par modèle — Novembre</div>
+          <div class="r1r2-title"><svg class="i"><use href="#i-cart"/></svg>Prix moyen par modèle — Décembre</div>
           <div id="prixBox"></div>
       </div>
     </div>
@@ -779,7 +779,7 @@
         <div class="chal card live now">
           <div class="chal-h">Novembre — Décembre <span class="chal-badge b-cyan">EN COURS</span></div>
           <div class="chal-pct" style="color:var(--cyan)"><span class="countup" data-stat="chal.pct" data-suffix=" %">0</span></div>
-          <div class="chal-sub"><span data-stat="chal.n"></span> / <span data-stat="chal.obj"></span> ventes · objectif provisoire (novembre seul, décembre à venir)</div>
+          <div class="chal-sub"><span data-stat="chal.n"></span> / <span data-stat="chal.obj"></span> ventes · objectif provisoire (novembre 12 + décembre à confirmer)</div>
           <div class="prog"><div class="cfill" data-stat-w="chal.pct" style="background:linear-gradient(90deg,#d9b64f,#8e6ce0)"></div></div>
         </div>
       </div>
@@ -797,7 +797,7 @@
 
     <div class="pod card reveal tile" id="pod-chal">
       <div class="pod-t"><svg class="i"><use href="#i-flame"/></svg>Podium — Challenge Novembre-Décembre</div>
-      <div class="pod-s">% objectif du challenge (provisoire : novembre seul) · réseau au <span class="res-date"></span> · toi en direct</div>
+      <div class="pod-s">% objectif du challenge · cumul novembre (tableau réseau du <span class="res-date"></span>) · toi : 12/12</div>
       <div class="pod-row" data-podium="chal" style="max-width:560px; margin:0 auto;"></div>
       <div class="pod-me"></div>
     </div>
@@ -807,19 +807,19 @@
 
   <!-- ============ LANE 3 : ANNÉE EN COURS ============ -->
   <section class="lane l-year" id="sec-annee">
-    <div class="lane-h"><div class="num-step">3</div><div class="ttl">Vision année — 2026</div><div class="desc">cumul depuis janvier · novembre en cours</div></div>
+    <div class="lane-h"><div class="num-step">3</div><div class="ttl">Vision année — 2026</div><div class="desc">cumul depuis janvier · décembre en cours</div></div>
 
     <div class="lane-body-wrap"><div class="lane-body-in">
     <div class="bento">
     <!-- HERO -->
     <div class="panel card reveal tile">
-      <div class="panel-h"><span class="dot"></span><h3>Progression 2026 — cumul de l'objectif annuel</h3><span class="end">% atteint · novembre en cours (pointillés)</span></div>
+      <div class="panel-h"><span class="dot"></span><h3>Progression 2026 — cumul de l'objectif annuel</h3><span class="end">% atteint · décembre en cours (pointillés)</span></div>
       <svg id="hero" viewBox="0 0 1000 380" role="img" aria-label="Progression cumulée 2026"></svg>
     </div>
 
     <!-- HERO VENTES (nombre brut) -->
     <div class="panel card reveal tile">
-      <div class="panel-h"><span class="dot"></span><h3>Ventes réalisées par mois — 2026</h3><span class="end">nombre de ventes · novembre en cours (pointillés)</span></div>
+      <div class="panel-h"><span class="dot"></span><h3>Ventes réalisées par mois — 2026</h3><span class="end">nombre de ventes · décembre en cours (pointillés)</span></div>
       <svg id="heroVentes" viewBox="0 0 1000 380" role="img" aria-label="Nombre de ventes par mois"></svg>
     </div>
 
@@ -840,8 +840,8 @@
         <div class="chip"><div class="ci" style="color:var(--blue)"><svg class="i"><use href="#i-target"/></svg></div><div><div class="ck">Objectif cumulé</div><div class="cv" style="color:var(--blue)"><span class="countup" data-stat="annee.obj">0</span></div></div></div>
         <div class="chip"><div class="ci" style="color:var(--green)"><svg class="i"><use href="#i-trend"/></svg></div><div><div class="ck">Ratio V/R1 (cumul)</div><div class="cv" style="color:var(--green)"><span class="countup" data-to="44" data-suffix=" %">0</span></div></div></div>
         <div class="chip"><div class="ci" style="color:var(--purple)"><svg class="i"><use href="#i-trophy"/></svg></div><div><div class="ck">Meilleur mois</div><div class="cv" style="color:var(--purple)">Octobre · 132 %</div></div></div>
-        <div class="chip"><div class="ci" style="color:var(--green)"><svg class="i"><use href="#i-check-circle"/></svg></div><div><div class="ck">Mois clos ≥ objectif</div><div class="cv" style="color:var(--green)">4 / 10</div></div></div>
-        <div class="chip"><div class="ci" style="color:var(--blue)"><svg class="i"><use href="#i-calendar"/></svg></div><div><div class="ck">Cumul Janv-Nov</div><div class="cv" style="color:var(--blue)"><span class="countup" data-stat="annee.n">0</span> / <span data-stat="annee.obj"></span></div></div></div>
+        <div class="chip"><div class="ci" style="color:var(--green)"><svg class="i"><use href="#i-check-circle"/></svg></div><div><div class="ck">Mois clos ≥ objectif</div><div class="cv" style="color:var(--green)">5 / 11</div></div></div>
+        <div class="chip"><div class="ci" style="color:var(--blue)"><svg class="i"><use href="#i-calendar"/></svg></div><div><div class="ck">Cumul Janv-Déc</div><div class="cv" style="color:var(--blue)"><span class="countup" data-stat="annee.n">0</span> / <span data-stat="annee.obj"></span></div></div></div>
         <div class="chip"><div class="ci" style="color:var(--purple)"><svg class="i"><use href="#i-pie"/></svg></div><div><div class="ck">Cumul atteint</div><div class="cv" style="color:var(--purple)"><span class="countup" data-stat="annee.pct" data-suffix=" %">0</span></div></div></div>
       </div>
     </div>
@@ -900,7 +900,8 @@
       <div class="panel card reveal" style="margin-bottom:0;">
         <div class="panel-h"><span class="dot" style="background:var(--purple);box-shadow:0 0 8px var(--purple)"></span><h3>Lecture rapide</h3></div>
         <ul class="read stagger">
-          <li>Cumul 2026 à <b><span data-stat="annee.pct"></span> %</b> de l'objectif (<span data-stat="annee.n"></span>/<span data-stat="annee.obj"></span>, novembre démarré) — objectif annuel élargi avec le mois de novembre (objectif 12 sur 14 jours travaillés).</li>
+          <li>Cumul 2026 à <b><span data-stat="annee.pct"></span> %</b> de l'objectif (<span data-stat="annee.n"></span>/<span data-stat="annee.obj"></span>, décembre démarré) — objectif de décembre <b>provisoire (19)</b> en attendant le tableau du directeur.</li>
+          <li>Novembre clos à <b>100 % (12/12)</b> malgré 6 jours de congés · <b>2 205 €</b> de commissions · 1ᵉʳ ex æquo avec Dubuisson au tableau du 27/11 · remise moyenne 6,8 % · Smart 8 503 € HT · 86 010 € HT signés · cumul annuel pile à l'objectif (154/154) au 30/11.</li>
           <li>Octobre clos à <b>132 % (25/19)</b> · <b>1ᵉʳ du réseau</b> · ratio V/R1 <b>63 %</b> · <b>6 750 €</b> de commissions · meilleur mois de l'année.</li>
           <li>Challenge Septembre-Octobre terminé à <b>105 % (40/38)</b> · qualifié avec Dubuisson, Mongin et Milson · <b>prime 1 100 €</b> (2ᵉ montant du réseau) : V2O 2ᵉ (51 %) 400 € · volume courant 4ᵉ 200 € · ventes directes 1ᵉʳ (17) 500 €.</li>
           <li>Prix moyens d'octobre : Smart <b>8 507 € HT</b> (réseau 8 660 €, objectif 8 613 €) · Line <b>3 656 € HT</b> (réseau 3 865 €, objectif 3 914 €) — les deux sous l'objectif, écart plus marqué sur le Line.</li>
@@ -917,7 +918,7 @@
     </div></div>
   </section>
 
-  <p class="note">OTOLIFT Monte-Escaliers · Données reporting commercial 2021 → novembre 2026 · Tableau de bord interne · V.11</p>
+  <p class="note">OTOLIFT Monte-Escaliers · Données reporting commercial 2021 → décembre 2026 · Tableau de bord interne · V.11</p>
 </div>
 
 <script>
@@ -934,11 +935,12 @@ const m2026=[
   {m:"Juillet",v:7,o:11,p:64,r:28},{m:"Août",v:13,o:14,p:93,r:47},   /* 14 → 13 : Chattou retirée le 02/11 */
   {m:"Septembre",v:15,o:19,p:79,r:39},   /* clos le 30/09 (2 annulations Bellion déduites) — ratio V/R1 déduit du tableau final : challenge 51 % (40 ventes) et octobre 63 % (25 ventes) */
   {m:"Octobre",v:25,o:19,p:132,r:63},   /* clos le 31/10 — tableau réseau final : 25/19, ratio V/R1 63 % */
+  {m:"Novembre",v:12,o:12,p:100,r:41},   /* clos le 30/11 — 12/12 · ratio V/R1 PROVISOIRE (tableau du 27/11 à 9 ventes) → à corriger avec le tableau final */
 ];
 /* progression cumul YTD %, juin en cours */
-const heroPts=[{m:"Janv.",y:88},{m:"Févr.",y:94},{m:"Mars",y:92},{m:"Avril",y:97},{m:"Mai",y:106},{m:"Juin",y:104},{m:"Juil.",y:99},{m:"Août",y:98},{m:"Sept.",y:95},{m:"Oct.",y:100},{m:"Nov.",y:0,live:true}]; /* Nov. : calculé automatiquement (STATS) */
+const heroPts=[{m:"Janv.",y:88},{m:"Févr.",y:94},{m:"Mars",y:92},{m:"Avril",y:97},{m:"Mai",y:106},{m:"Juin",y:104},{m:"Juil.",y:99},{m:"Août",y:98},{m:"Sept.",y:95},{m:"Oct.",y:100},{m:"Nov.",y:100},{m:"Déc.",y:0,live:true}]; /* Déc. : calculé automatiquement (STATS) */
 /* ventes par mois (footer) */
-const ventesMois=[{m:"Janv.",v:14},{m:"Févr.",v:12},{m:"Mars",v:18},{m:"Avril",v:17},{m:"Mai",v:10},{m:"Juin",v:11},{m:"Juil.",v:7},{m:"Août",v:13},{m:"Sept.",v:15},{m:"Oct.",v:25},{m:"Nov.",v:0,live:true}]; /* Nov. : calculé automatiquement (STATS) */
+const ventesMois=[{m:"Janv.",v:14},{m:"Févr.",v:12},{m:"Mars",v:18},{m:"Avril",v:17},{m:"Mai",v:10},{m:"Juin",v:11},{m:"Juil.",v:7},{m:"Août",v:13},{m:"Sept.",v:15},{m:"Oct.",v:25},{m:"Nov.",v:12},{m:"Déc.",v:0,live:true}]; /* Déc. : calculé automatiquement (STATS) */
 /* === COMMISSIONS ===
    Chaque entrée = nombre d'étages de la vente (1, 2 ou 3). La POSITION dans le tableau
    (1er, 2e, …) détermine le palier : 1-5 → 100€, 6-10 → 200€, 11-40 → 300€.
@@ -1034,23 +1036,29 @@ const salesNov=[
   {client:"Quint", floors:1, r1:true, payment:"direct", remise:8.69, modele:"smart", ht:7914.69, date:"2026-11-27"}, /* VOF-291901 (devis 27/11) — RDC → 1er (Longueil-Annel) · R1 · virement 100 % à l'installation · TTC cat. 9 637,43 − mesures 450 − remise suppl. 837,43 = 8 350 € TTC */
   {client:"Hainaut", floors:1, r1:false, payment:"direct", remise:7.47, modele:"smart", ht:8530.81, date:"2026-11-30"}, /* VOF-290880 (devis 16/11) — RDC → 1er (Montmorency) · BDC signé le 30/11 · R2 · acompte 30 % chèque 2 700 € + prélèvement 3x · TTC cat. 10 212,40 − mesures 450 − remise suppl. 762,40 = 9 000 € TTC */
   {client:"Da Mota Vieira Esteves", floors:1, r1:false, payment:"direct", remise:7.54, modele:"smart", ht:8815.17, date:"2026-11-30"}, /* VOF-291248 — BDC signé le 30/11 (annule et remplace : cliente finalement non éligible aux subventions, nouveau prix) · 9 300 € TTC · acompte 30 % chèque 2 790 € + prélèvement 3x · R2 · 1 étage · TTC cat. 10 544,73 − mesures 450 − remise suppl. 794,73 = 9 300 € TTC */
-]; /* ventes du mois en cours (Novembre) — cycle commission actif */
-const challengeSalesND=salesNov; /* challenge Novembre-Décembre — ajouter salesDec en décembre */
+]; /* novembre CLOS : 12/12 (100 %) · 2 205 € de commissions */
+const salesDec=[
+  /* même format : {client, floors, r1, payment, remise, modele:"smart"|"line"|"two", ht, date:"2026-12-JJ"} */
+  {client:"Lallet", floors:1, r1:false, payment:"direct", remise:5.55, modele:"two", ht:9004.74, date:"2026-12-01"}, /* VOF-291558 (devis 01/12) — Otolift TWO, extérieur : niveau de la rue → porte d'entrée (Rosoy-en-Multien, 60) · R1/R2 à confirmer · chèque 100 % à l'installation · TTC cat. 10 534,17 − mesures 450 − remise suppl. 584,17 = 9 500 € TTC */
+]; /* ventes du mois en cours (Décembre) — cycle commission actif */
+const challengeSalesND=salesNov.concat(salesDec); /* challenge Novembre-Décembre */
 
 /* ===== V.10 : tous les compteurs du mois / challenge / année sont calculés ici =====
-   Pour ajouter une vente : une seule ligne dans salesNov. Rien d'autre à mettre à jour. */
+   Pour ajouter une vente : une seule ligne dans salesDec. Rien d'autre à mettre à jour. */
 /* RÈGLE DE RATTACHEMENT (consigne de Mickael, 31/10/2026) :
    quand le 1er du mois tombe un samedi ou un dimanche, toutes les ventes reçues pendant ce week-end
    sont enregistrées sur le MOIS PRÉCÉDENT (les saisir avec la date du dernier jour du mois précédent).
    Ex. : 1er novembre 2026 = dimanche → ventes des 31/10 et 01/11 comptées en octobre. */
-/* Novembre 2026 (tableau des objectifs du directeur) : 14 jours travaillés, objectif 28 rendez-vous (2/jour),
+/* Décembre 2026 : 1er = mardi (règle du week-end non applicable). 22 jours ouvrés (25/12 férié).
+   Objectif de ventes PROVISOIRE (19, comme septembre-octobre) en attendant le tableau du directeur.
+   Novembre 2026 (tableau des objectifs du directeur) : 14 jours travaillés, objectif 28 rendez-vous (2/jour),
    objectif de ventes 12 (12,3 arrondi), ratio V/R1 cible 44 %. Le 1er (dimanche) appartient à octobre → le mois démarre le 2.
    11/11 férié. Congés : ajouter les dates dans "conges" (["2026-11-JJ","2026-11-JJ"] = du … au …) dès qu'elles sont connues. */
-const MOIS={label:"Novembre", annee:2026, index:10, jours:30, premierJour:2, objectif:12, joursTravailles:14, objectifVisites:28, ratioCible:44,
-  feries:["2026-11-11"], conges:["2026-11-19","2026-11-26"], ventes:salesNov};   /* congés du jeudi 19 au jeudi 26 novembre (6 jours ouvrés) */
-const MOIS_PREC={label:"octobre", ventes:salesOct};   /* mois précédent (comparaisons) */
-/* Challenge Novembre-Décembre : objectif de décembre pas encore communiqué → objectif PROVISOIRE = novembre seul (12). */
-const CHALLENGE={label:"Nov.-Déc.", objectif:12, provisoire:true, debut:"2026-11-02", fin:"2026-12-31", ventes:challengeSalesND};
+const MOIS={label:"Décembre", annee:2026, index:11, jours:31, premierJour:1, objectif:19, joursTravailles:22, objectifVisites:44, ratioCible:44,
+  feries:["2026-12-25"], conges:[], ventes:salesDec};   /* objectif provisoire · congés : ajouter ["2026-12-JJ","2026-12-JJ"] dès qu'ils sont connus */
+const MOIS_PREC={label:"novembre", court:"nov.", ventes:salesNov};   /* mois précédent (comparaisons) */
+/* Challenge Novembre-Décembre : objectif de décembre pas encore communiqué → objectif PROVISOIRE = 12 (nov.) + 19 (déc. provisoire). */
+const CHALLENGE={label:"Nov.-Déc.", objectif:31, provisoire:true, debut:"2026-11-02", fin:"2026-12-31", ventes:challengeSalesND};
 /* Jours ouvrés : lun-ven, hors fériés et congés déclarés */
 const ISO=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
 const FERIES_2026=["2026-11-11","2026-12-25"];
@@ -1081,8 +1089,8 @@ heroPts[heroPts.length-1].y=STATS.annee.pct;
 })();
 /* ===== Podiums réseau : données des autres commerciaux (tableau réseau) + MES compteurs à moi =====
    Mettre à jour RESEAU à chaque nouveau tableau (ma propre ligne est ignorée : ce sont mes compteurs qui comptent). */
-const RESEAU={date:"27/11 (W48)", final:false, ratioMoi:44,
-  me:{mois:[25,19], chal:[40,38]},   /* utilisé seulement si final:true (mois clos) — sinon mes compteurs en direct */
+const RESEAU={date:"27/11", final:true, ratioMoi:44,
+  me:{mois:[12,12], chal:[12,12]},   /* novembre clos : mes résultats figés (12/12) face au tableau du 27/11 — repasser final:false au 1er tableau de décembre */
   subvMois:{label:"octobre", ventes:salesOct, reseau:26.5},
   reps:[
   /* TABLEAU RÉSEAU NOVEMBRE (W45–W48) — nom, novembre [ventes,obj], challenge nov-déc [ventes,obj], année [ventes,obj], ratio V/R1 cumul % */
@@ -1566,7 +1574,7 @@ function renderPrix(){
   const withHT=MOIS.ventes.filter(s=>s.ht && s.modele);
   const grp=m=>{ const l=withHT.filter(s=>s.modele===m); const sum=l.reduce((a,s)=>a+s.ht,0);
     return {n:l.length, avg:l.length?sum/l.length:0, sum, min:l.length?Math.min(...l.map(s=>s.ht)):0, max:l.length?Math.max(...l.map(s=>s.ht)):0}; };
-  const S=grp("smart"), L=grp("line"), tot=S.sum+L.sum, n=S.n+L.n, TVA=1.055; /* TVA 5,5 % */
+  const S=grp("smart"), L=grp("line"), T=grp("two"), tot=S.sum+L.sum+T.sum, n=S.n+L.n+T.n, TVA=1.055; /* TVA 5,5 % */
   const col=(g,name,cls)=>`<div class="px-col ${cls}">
       <div class="px-name">${name}</div>
       <div class="px-val">${g.n?`<span data-anim="${Math.round(g.avg)}" data-suffix=" €">0 €</span>`:"—"}</div>
@@ -1576,20 +1584,21 @@ function renderPrix(){
     </div>`;
   /* Repères : mes prix du mois précédent, moyenne réseau (mail du directeur) et objectif société */
   const cell=(v,o)=>`<td class="${v>=o?"ok":"ko"}">${fmtEUR(Math.round(v))} €</td>`;
-  const refTable=`<table class="px-ref"><thead><tr><th></th><th>Toi ${PRIX_REF.reseau.label}</th><th>Réseau ${PRIX_REF.reseau.label}</th><th>Objectif</th></tr></thead><tbody>
+  const refTable=`<table class="px-ref"><thead><tr><th></th><th>Toi ${MOIS_PREC.court||PRIX_REF.reseau.label}</th><th>Réseau ${PRIX_REF.reseau.label}</th><th>Objectif</th></tr></thead><tbody>
     ${[["smart","Smart"],["line","Line"]].map(([k,lb])=>`<tr><th>${lb}</th>${cell(prevAvg(k),PRIX_REF.objectif[k])}${cell(PRIX_REF.reseau[k],PRIX_REF.objectif[k])}<td>${fmtEUR(PRIX_REF.objectif[k])} €</td></tr>`).join("")}
     </tbody></table>`;
   box.innerHTML=
     `<div class="px-grid">${col(S,"Modul-Air Smart","smart")}${col(L,"Line","line")}</div>
-    <div class="px-split"><i class="smart" style="width:${n?S.n/n*100:0}%"></i><i class="line" style="width:${n?L.n/n*100:0}%"></i></div>
-    <div class="px-leg"><span><b class="smart"></b>Smart ${n?Math.round(S.n/n*100):0} %</span><span><b class="line"></b>Line ${n?Math.round(L.n/n*100):0} %</span></div>
+    <div class="px-split"><i class="smart" style="width:${n?S.n/n*100:0}%"></i><i class="line" style="width:${n?L.n/n*100:0}%"></i>${T.n?`<i class="two" style="width:${T.n/n*100}%"></i>`:""}</div>
+    <div class="px-leg"><span><b class="smart"></b>Smart ${n?Math.round(S.n/n*100):0} %</span><span><b class="line"></b>Line ${n?Math.round(L.n/n*100):0} %</span>${T.n?`<span><b class="two"></b>TWO ${Math.round(T.n/n*100)} %</span>`:""}</div>
+    ${T.n?`<div class="rythme-compare">Otolift TWO : <b>${T.n} vente${T.n>1?"s":""}</b> · ${fmtEUR(Math.round(T.avg))} € HT en moyenne (${fmtEUR(Math.round(T.avg*TVA))} € TTC) — hors moyennes Smart / Line</div>`:""}
     ${refTable}
     <div class="rythme-compare">${n?`Toutes ventes : <b>${fmtEUR(Math.round(tot/n))} € HT</b> (${fmtEUR(Math.round(tot/n*TVA))} € TTC) en moyenne · CA HT signé : <b>${fmtEUR(Math.round(tot))} €</b>`:`Aucun prix renseigné en ${MOIS.label.toLowerCase()} pour l'instant`}</div>`;
   playOnView(box);
 }
 function fillJuin(){ const f=document.getElementById("juinFill"); if(f) f.style.width=Math.min(100,STATS.mois.pct)+"%"; renderR1R2("r1r2Mois",MOIS.label.toLowerCase(), MOIS.ventes); renderRythme(); }
 /* Modes de paiement 2026 — cumule chaque mois suivi en détail (étendre paymentAll à chaque nouveau mois archivé) */
-const paymentAll=salesJuillet.concat(salesAout).concat(salesSept).concat(salesOct).concat(salesNov);
+const paymentAll=salesJuillet.concat(salesAout).concat(salesSept).concat(salesOct).concat(salesNov).concat(salesDec);
 function renderPayments(){
   const donut=document.getElementById("payDonut");
   const legend=document.getElementById("payLegend");
@@ -1649,7 +1658,7 @@ function renderRythmeChallenge(){
       <div class="rythme-col"><div class="rythme-val">${ventesRestantes}</div><div class="rythme-lbl">ventes restantes<br>(challenge)</div></div>
       <div class="rythme-col"><div class="rythme-val" style="color:var(--purple)">${fmt(rRequis)}</div><div class="rythme-lbl">ventes/jour<br>pour la prime</div></div>
     </div>
-    <div class="rythme-compare">Cumul challenge à date : <b>${ventesChallenge} / ${objectifChallenge}</b> · novembre + décembre${CHALLENGE.provisoire?" · objectif provisoire (novembre seul, décembre à venir)":""}.</div>
+    <div class="rythme-compare">Cumul challenge à date : <b>${ventesChallenge} / ${objectifChallenge}</b> · novembre + décembre${CHALLENGE.provisoire?" · objectif provisoire (décembre à confirmer)":""}.</div>
     <div class="rythme-note" style="color:${statutColor}">${statut}</div>
     <div class="rythme-compare" style="opacity:.75; margin-top:6px;">Repère indicatif pour la prime de challenge — n'affecte pas ton objectif mensuel.</div>`;
 }
