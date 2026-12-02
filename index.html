@@ -900,7 +900,7 @@
       <div class="panel card reveal" style="margin-bottom:0;">
         <div class="panel-h"><span class="dot" style="background:var(--purple);box-shadow:0 0 8px var(--purple)"></span><h3>Lecture rapide</h3></div>
         <ul class="read stagger">
-          <li>Cumul 2026 à <b><span data-stat="annee.pct"></span> %</b> de l'objectif (<span data-stat="annee.n"></span>/<span data-stat="annee.obj"></span>, décembre démarré) — objectif de décembre <b>provisoire (19)</b> en attendant le tableau du directeur.</li>
+          <li>Cumul 2026 à <b><span data-stat="annee.pct"></span> %</b> de l'objectif (<span data-stat="annee.n"></span>/<span data-stat="annee.obj"></span>, décembre démarré) — objectif de décembre <b>provisoire (13)</b> en attendant le tableau du directeur · travail du 1ᵉʳ au 21/12 (15 jours), congés de fin d'année du 22 au 31/12.</li>
           <li>Novembre clos à <b>100 % (12/12)</b> malgré 6 jours de congés · <b>2 205 €</b> de commissions · 1ᵉʳ ex æquo avec Dubuisson au tableau du 27/11 · remise moyenne 6,8 % · Smart 8 503 € HT · 86 010 € HT signés · cumul annuel pile à l'objectif (154/154) au 30/11.</li>
           <li>Octobre clos à <b>132 % (25/19)</b> · <b>1ᵉʳ du réseau</b> · ratio V/R1 <b>63 %</b> · <b>6 750 €</b> de commissions · meilleur mois de l'année.</li>
           <li>Challenge Septembre-Octobre terminé à <b>105 % (40/38)</b> · qualifié avec Dubuisson, Mongin et Milson · <b>prime 1 100 €</b> (2ᵉ montant du réseau) : V2O 2ᵉ (51 %) 400 € · volume courant 4ᵉ 200 € · ventes directes 1ᵉʳ (17) 500 €.</li>
@@ -1051,16 +1051,16 @@ const challengeSalesND=salesNov.concat(salesDec); /* challenge Novembre-Décembr
    quand le 1er du mois tombe un samedi ou un dimanche, toutes les ventes reçues pendant ce week-end
    sont enregistrées sur le MOIS PRÉCÉDENT (les saisir avec la date du dernier jour du mois précédent).
    Ex. : 1er novembre 2026 = dimanche → ventes des 31/10 et 01/11 comptées en octobre. */
-/* Décembre 2026 : 1er = mardi (règle du week-end non applicable). 22 jours ouvrés (25/12 férié).
-   Objectif de ventes PROVISOIRE (19, comme septembre-octobre) en attendant le tableau du directeur.
+/* Décembre 2026 : 1er = mardi (règle du week-end non applicable). Travail du 01 au 21/12 = 15 jours, congés du 22 au 31/12.
+   Objectif de ventes PROVISOIRE (13, au prorata du rythme de novembre) en attendant le tableau du directeur.
    Novembre 2026 (tableau des objectifs du directeur) : 14 jours travaillés, objectif 28 rendez-vous (2/jour),
    objectif de ventes 12 (12,3 arrondi), ratio V/R1 cible 44 %. Le 1er (dimanche) appartient à octobre → le mois démarre le 2.
    11/11 férié. Congés : ajouter les dates dans "conges" (["2026-11-JJ","2026-11-JJ"] = du … au …) dès qu'elles sont connues. */
-const MOIS={label:"Décembre", annee:2026, index:11, jours:31, premierJour:1, objectif:19, joursTravailles:22, objectifVisites:44, ratioCible:44,
-  feries:["2026-12-25"], conges:[], ventes:salesDec};   /* objectif provisoire · congés : ajouter ["2026-12-JJ","2026-12-JJ"] dès qu'ils sont connus */
+const MOIS={label:"Décembre", annee:2026, index:11, jours:31, premierJour:1, objectif:13, joursTravailles:15, objectifVisites:30, ratioCible:44,
+  feries:["2026-12-25"], conges:["2026-12-22","2026-12-31"], ventes:salesDec};   /* travail du 01 au 21/12 (15 jours), congés de fin d'année du 22 au 31/12 · objectif PROVISOIRE 13 (rythme de novembre : 12,3 pour 14 j → ≈ 0,88/j × 15 j) */
 const MOIS_PREC={label:"novembre", court:"nov.", ventes:salesNov};   /* mois précédent (comparaisons) */
-/* Challenge Novembre-Décembre : objectif de décembre pas encore communiqué → objectif PROVISOIRE = 12 (nov.) + 19 (déc. provisoire). */
-const CHALLENGE={label:"Nov.-Déc.", objectif:31, provisoire:true, debut:"2026-11-02", fin:"2026-12-31", ventes:challengeSalesND};
+/* Challenge Novembre-Décembre : objectif de décembre pas encore communiqué → objectif PROVISOIRE = 12 (nov.) + 13 (déc. provisoire). */
+const CHALLENGE={label:"Nov.-Déc.", objectif:25, provisoire:true, debut:"2026-11-02", fin:"2026-12-31", ventes:challengeSalesND};
 /* Jours ouvrés : lun-ven, hors fériés et congés déclarés */
 const ISO=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
 const FERIES_2026=["2026-11-11","2026-12-25"];
