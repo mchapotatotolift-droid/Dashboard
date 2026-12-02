@@ -664,7 +664,7 @@
       <!-- podium du mois -->
       <div class="pod card reveal tile w2" id="pod-month">
         <div class="pod-t"><svg class="i"><use href="#i-calendar"/></svg>Podium du mois — Novembre (clos)</div>
-        <div class="pod-s">% objectif novembre · tableau réseau du <span class="res-date"></span> (final à venir) · toi : 12/12</div>
+        <div class="pod-s">% objectif novembre · tableau réseau du <span class="res-date"></span> · toi : 12/12 (le tableau t'en compte 9)</div>
         <div class="pod-row" data-podium="mois"></div>
         <div class="pod-me"></div>
       </div>
@@ -1091,21 +1091,21 @@ heroPts[heroPts.length-1].y=STATS.annee.pct;
 })();
 /* ===== Podiums réseau : données des autres commerciaux (tableau réseau) + MES compteurs à moi =====
    Mettre à jour RESEAU à chaque nouveau tableau (ma propre ligne est ignorée : ce sont mes compteurs qui comptent). */
-const RESEAU={date:"27/11", final:true, ratioMoi:44,
-  me:{mois:[12,12], chal:[12,12]},   /* novembre clos : mes résultats figés (12/12) face au tableau du 27/11 — repasser final:false au 1er tableau de décembre */
+const RESEAU={date:"02/12", final:true, ratioMoi:44,
+  me:{mois:[12,12], chal:[12,12]},   /* novembre clos : mes résultats figés (12/12) — le tableau ne m'en compte que 9 (Avoine/Quint W48 et les 2 ventes du 30/11 manquantes) — repasser final:false au 1er tableau de décembre */
   subvMois:{label:"octobre", ventes:salesOct, reseau:26.5},
   reps:[
-  /* TABLEAU RÉSEAU NOVEMBRE (W45–W48) — nom, novembre [ventes,obj], challenge nov-déc [ventes,obj], année [ventes,obj], ratio V/R1 cumul % */
-  ["Franck Abgrall",[12,17],[12,17],[122,165],38], ["Pascal Clivio",[6,17],[6,17],[111,176],32],
-  ["Cyrille Mongin",[14,17],[14,17],[167,168],41], ["Didier Milson",[12,16],[12,16],[169,171],42],
-  ["Fabrice Leroy",[10,17],[10,17],[115,172],40], ["Vincent Bergey",[8,15],[8,15],[121,177],42],
-  ["Jean Louis Amar",[8,17],[8,17],[96,167],32], ["Patrice Arnal",[7,17],[7,17],[101,180],29],
-  ["Valérie Bauge",[7,14],[7,14],[83,160],29], ["David Puchois",[16,17],[16,17],[166,167],46],
-  ["Safia Mehaya",[12,17],[12,17],[75,140],35], ["Elizabeth Bonnot",[7,17],[7,17],[105,170],30],
-  ["Guillaume Dubuisson",[15,15],[15,15],[174,163],50], ["Yoann Granger",[4,15],[4,15],[103,171],31],
-  ["Simon Pagnoni",[8,15],[8,15],[103,171],35], ["Jerome Gatien",[4,15],[4,15],[78,163],33],
-  ["Romain Manci",[7,15],[7,15],[102,168],42], ["Bakhti Rouahi",[11,17],[11,17],[138,167],45],
-  ["Julien Legay",[2,17],[2,17],[78,179],24]
+  /* TABLEAU RÉSEAU NOVEMBRE (W45–W48, reçu le 02/12) — nom, novembre [ventes,obj], challenge nov-déc [ventes,obj], année [ventes,obj], ratio V/R1 cumul % */
+  ["Franck Abgrall",[14,17],[14,17],[124,165],38], ["Pascal Clivio",[9,17],[9,17],[114,176],33],
+  ["Cyrille Mongin",[17,17],[17,17],[170,168],42], ["Didier Milson",[15,16],[15,16],[172,171],42],
+  ["Fabrice Leroy",[12,17],[12,17],[117,172],40], ["Vincent Bergey",[10,15],[10,15],[123,177],42],
+  ["Jean Louis Amar",[8,17],[8,17],[96,167],32], ["Patrice Arnal",[13,17],[13,17],[107,180],31],
+  ["Valérie Bauge",[7,14],[7,14],[83,160],29], ["David Puchois",[17,17],[17,17],[167,167],46],
+  ["Safia Mehaya",[12,17],[12,17],[75,140],34], ["Elizabeth Bonnot",[9,17],[9,17],[107,170],30],
+  ["Guillaume Dubuisson",[16,15],[16,15],[175,163],50], ["Yoann Granger",[8,15],[8,15],[107,171],32],
+  ["Simon Pagnoni",[10,15],[10,15],[105,171],35], ["Jerome Gatien",[5,15],[5,15],[79,163],34],
+  ["Romain Manci",[9,15],[9,15],[104,168],42], ["Bakhti Rouahi",[13,17],[13,17],[140,167],45],
+  ["Julien Legay",[3,17],[3,17],[79,179],24]
 ]};
 (function renderPodiums(){
   document.querySelectorAll(".res-date").forEach(n=>n.textContent=RESEAU.date);
