@@ -664,7 +664,7 @@
       <!-- podium du mois -->
       <div class="pod card reveal tile w2" id="pod-month">
         <div class="pod-t"><svg class="i"><use href="#i-calendar"/></svg>Podium du mois — Novembre (clos)</div>
-        <div class="pod-s">% objectif novembre · tableau réseau du <span class="res-date"></span> · toi : 12/12 (le tableau t'en compte 9)</div>
+        <div class="pod-s">% objectif novembre · tableau réseau du <span class="res-date"></span> · toi : 12/12 (Quint et les ventes du 30/11 pas encore dans le tableau)</div>
         <div class="pod-row" data-podium="mois"></div>
         <div class="pod-me"></div>
       </div>
@@ -1091,11 +1091,11 @@ heroPts[heroPts.length-1].y=STATS.annee.pct;
 })();
 /* ===== Podiums réseau : données des autres commerciaux (tableau réseau) + MES compteurs à moi =====
    Mettre à jour RESEAU à chaque nouveau tableau (ma propre ligne est ignorée : ce sont mes compteurs qui comptent). */
-const RESEAU={date:"02/12", final:true, ratioMoi:44,
-  me:{mois:[12,12], chal:[12,12]},   /* novembre clos : mes résultats figés (12/12) — le tableau ne m'en compte que 9 (Avoine/Quint W48 et les 2 ventes du 30/11 manquantes) — repasser final:false au 1er tableau de décembre */
+const RESEAU={date:"27/11 (soir)", final:true, ratioMoi:44,
+  me:{mois:[12,12], chal:[12,12]},   /* novembre clos : mes résultats figés (12/12) — le tableau (envoyé le 27/11) m'en compte 9 : Quint (27/11) et les 2 ventes du 30/11 pas encore saisies — repasser final:false au 1er tableau de décembre */
   subvMois:{label:"octobre", ventes:salesOct, reseau:26.5},
   reps:[
-  /* TABLEAU RÉSEAU NOVEMBRE (W45–W48, reçu le 02/12) — nom, novembre [ventes,obj], challenge nov-déc [ventes,obj], année [ventes,obj], ratio V/R1 cumul % */
+  /* TABLEAU RÉSEAU NOVEMBRE (W45–W48, envoyé le 27/11 par le directeur) — nom, novembre [ventes,obj], challenge nov-déc [ventes,obj], année [ventes,obj], ratio V/R1 cumul % */
   ["Franck Abgrall",[14,17],[14,17],[124,165],38], ["Pascal Clivio",[9,17],[9,17],[114,176],33],
   ["Cyrille Mongin",[17,17],[17,17],[170,168],42], ["Didier Milson",[15,16],[15,16],[172,171],42],
   ["Fabrice Leroy",[12,17],[12,17],[117,172],40], ["Vincent Bergey",[10,15],[10,15],[123,177],42],
