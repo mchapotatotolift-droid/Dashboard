@@ -779,7 +779,7 @@
         <div class="chal card live now">
           <div class="chal-h">Novembre — Décembre <span class="chal-badge b-cyan">EN COURS</span></div>
           <div class="chal-pct" style="color:var(--cyan)"><span class="countup" data-stat="chal.pct" data-suffix=" %">0</span></div>
-          <div class="chal-sub"><span data-stat="chal.n"></span> / <span data-stat="chal.obj"></span> ventes · objectif provisoire (novembre 12 + décembre à confirmer)</div>
+          <div class="chal-sub"><span data-stat="chal.n"></span> / <span data-stat="chal.obj"></span> ventes · objectif 25 (novembre 12 + décembre 13)</div>
           <div class="prog"><div class="cfill" data-stat-w="chal.pct" style="background:linear-gradient(90deg,#d9b64f,#8e6ce0)"></div></div>
         </div>
       </div>
@@ -900,7 +900,7 @@
       <div class="panel card reveal" style="margin-bottom:0;">
         <div class="panel-h"><span class="dot" style="background:var(--purple);box-shadow:0 0 8px var(--purple)"></span><h3>Lecture rapide</h3></div>
         <ul class="read stagger">
-          <li>Cumul 2026 à <b><span data-stat="annee.pct"></span> %</b> de l'objectif (<span data-stat="annee.n"></span>/<span data-stat="annee.obj"></span>, décembre démarré) — objectif de décembre <b>provisoire (13)</b> en attendant le tableau du directeur · travail du 1ᵉʳ au 21/12 (15 jours), congés de fin d'année du 22 au 31/12.</li>
+          <li>Cumul 2026 à <b><span data-stat="annee.pct"></span> %</b> de l'objectif (<span data-stat="annee.n"></span>/<span data-stat="annee.obj"></span>, décembre démarré) — objectif de décembre <b>13</b> (tableau du directeur : 15 jours, 30 visites, 13,2 ventes) · travail du 1ᵉʳ au 21/12 (15 jours), congés de fin d'année du 22 au 31/12.</li>
           <li>Novembre clos à <b>100 % (12/12)</b> malgré 6 jours de congés · <b>2 205 €</b> de commissions · ratio V/R1 <b>48 %</b> (tableau final) · remise moyenne 6,8 % · Smart 8 503 € HT · 86 010 € HT signés · cumul annuel pile à l'objectif (154/154) au 30/11.</li>
           <li>Octobre clos à <b>132 % (25/19)</b> · <b>1ᵉʳ du réseau</b> · ratio V/R1 <b>63 %</b> · <b>6 750 €</b> de commissions · meilleur mois de l'année.</li>
           <li>Challenge Septembre-Octobre terminé à <b>105 % (40/38)</b> · qualifié avec Dubuisson, Mongin et Milson · <b>prime 1 100 €</b> (2ᵉ montant du réseau) : V2O 2ᵉ (51 %) 400 € · volume courant 4ᵉ 200 € · ventes directes 1ᵉʳ (17) 500 €.</li>
@@ -1054,15 +1054,15 @@ const challengeSalesND=salesNov.concat(salesDec); /* challenge Novembre-Décembr
    sont enregistrées sur le MOIS PRÉCÉDENT (les saisir avec la date du dernier jour du mois précédent).
    Ex. : 1er novembre 2026 = dimanche → ventes des 31/10 et 01/11 comptées en octobre. */
 /* Décembre 2026 : 1er = mardi (règle du week-end non applicable). Travail du 01 au 21/12 = 15 jours, congés du 22 au 31/12.
-   Objectif de ventes PROVISOIRE (13, au prorata du rythme de novembre) en attendant le tableau du directeur.
+   Objectif de ventes 13 confirmé par le tableau du directeur (15 jours, 30 visites, V2O cible 44 %).
    Novembre 2026 (tableau des objectifs du directeur) : 14 jours travaillés, objectif 28 rendez-vous (2/jour),
    objectif de ventes 12 (12,3 arrondi), ratio V/R1 cible 44 %. Le 1er (dimanche) appartient à octobre → le mois démarre le 2.
    11/11 férié. Congés : ajouter les dates dans "conges" (["2026-11-JJ","2026-11-JJ"] = du … au …) dès qu'elles sont connues. */
 const MOIS={label:"Décembre", annee:2026, index:11, jours:31, premierJour:1, objectif:13, joursTravailles:15, objectifVisites:30, ratioCible:44,
-  feries:["2026-12-25"], conges:["2026-12-22","2026-12-31"], ventes:salesDec};   /* travail du 01 au 21/12 (15 jours), congés de fin d'année du 22 au 31/12 · objectif PROVISOIRE 13 (rythme de novembre : 12,3 pour 14 j → ≈ 0,88/j × 15 j) */
+  feries:["2026-12-25"], conges:["2026-12-22","2026-12-31"], ventes:salesDec};   /* travail du 01 au 21/12 (15 jours), congés de fin d'année du 22 au 31/12 · objectif 13 confirmé (tableau du directeur : 15 j travaillés, 30 visites, 13,2 ventes) */
 const MOIS_PREC={label:"novembre", court:"nov.", ventes:salesNov};   /* mois précédent (comparaisons) */
-/* Challenge Novembre-Décembre : objectif de décembre pas encore communiqué → objectif PROVISOIRE = 12 (nov.) + 13 (déc. provisoire). */
-const CHALLENGE={label:"Nov.-Déc.", objectif:25, provisoire:true, debut:"2026-11-02", fin:"2026-12-31", ventes:challengeSalesND};
+/* Challenge Novembre-Décembre : objectif = 12 (nov.) + 13 (déc.) = 25, confirmé. */
+const CHALLENGE={label:"Nov.-Déc.", objectif:25, provisoire:false, debut:"2026-11-02", fin:"2026-12-31", ventes:challengeSalesND};
 /* Jours ouvrés : lun-ven, hors fériés et congés déclarés */
 const ISO=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
 const FERIES_2026=["2026-11-11","2026-12-25"];
