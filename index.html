@@ -904,6 +904,8 @@
           <li>Novembre clos à <b>100 % (12/12)</b> malgré 6 jours de congés · <b>2 205 €</b> de commissions · 1ᵉʳ ex æquo avec Dubuisson au tableau du 27/11 · remise moyenne 6,8 % · Smart 8 503 € HT · 86 010 € HT signés · cumul annuel pile à l'objectif (154/154) au 30/11.</li>
           <li>Octobre clos à <b>132 % (25/19)</b> · <b>1ᵉʳ du réseau</b> · ratio V/R1 <b>63 %</b> · <b>6 750 €</b> de commissions · meilleur mois de l'année.</li>
           <li>Challenge Septembre-Octobre terminé à <b>105 % (40/38)</b> · qualifié avec Dubuisson, Mongin et Milson · <b>prime 1 100 €</b> (2ᵉ montant du réseau) : V2O 2ᵉ (51 %) 400 € · volume courant 4ᵉ 200 € · ventes directes 1ᵉʳ (17) 500 €.</li>
+          <li>Bilan réseau de novembre (directeur, 03/12) : <b>264 ventes / 318 (83 %)</b> · taux de transfo 43 % (objectif 44 %) · 613 RDV / 746 (82 %) · subventions 21 % des ventes (toi 25 %, 3/12) · <b>tu fais partie des 7 commerciaux à l'objectif</b> avec Franck, Cyrille, Didier, Valérie, David et Guillaume.</li>
+          <li>Prix moyens de novembre : Smart <b>8 503 € HT</b> (réseau 8 515 €, objectif 8 613 €) · Line <b>3 160 € HT</b> (réseau 3 851 €, objectif 3 914 €) — Smart au niveau du réseau, Line nettement en dessous · prix réseau en baisse (opération Black Friday).</li>
           <li>Prix moyens d'octobre : Smart <b>8 507 € HT</b> (réseau 8 660 €, objectif 8 613 €) · Line <b>3 656 € HT</b> (réseau 3 865 €, objectif 3 914 €) — les deux sous l'objectif, écart plus marqué sur le Line.</li>
           <li>Septembre clos à <b>79 % (15/19)</b> après l'annulation des 2 commandes Bellion · <b>3 240 €</b> de commissions · 3ᵉ ex æquo du podium du mois (tableau réseau au 25/09) · remise moyenne 8,1 % (hors remise pour mesures) · 104 995 € HT signés.</li>
           <li>Août clos à <b>93 % (13/14)</b> après le retrait de la vente Chattou (identifiée le 02/11 avec le directeur) · ratio V2O record à <b>47 %</b>.</li>
@@ -1093,7 +1095,7 @@ heroPts[heroPts.length-1].y=STATS.annee.pct;
    Mettre à jour RESEAU à chaque nouveau tableau (ma propre ligne est ignorée : ce sont mes compteurs qui comptent). */
 const RESEAU={date:"27/11 (soir)", final:true, ratioMoi:44,
   me:{mois:[12,12], chal:[12,12]},   /* novembre clos : mes résultats figés (12/12) — le tableau (envoyé le 27/11) m'en compte 9 : Quint (27/11) et les 2 ventes du 30/11 pas encore saisies — repasser final:false au 1er tableau de décembre */
-  subvMois:{label:"octobre", ventes:salesOct, reseau:26.5},
+  subvMois:{label:"novembre", ventes:salesNov, reseau:21},   /* bilan du directeur (03/12) : 21 % des 264 ventes réseau issues des subventions */
   reps:[
   /* TABLEAU RÉSEAU NOVEMBRE (W45–W48, envoyé le 27/11 par le directeur) — nom, novembre [ventes,obj], challenge nov-déc [ventes,obj], année [ventes,obj], ratio V/R1 cumul % */
   ["Franck Abgrall",[14,17],[14,17],[124,165],38], ["Pascal Clivio",[9,17],[9,17],[114,176],33],
@@ -1568,7 +1570,7 @@ function renderRemise(){
   playOnView(box);
 }
 /* Prix moyens HT de référence (mail du directeur, bilan d'octobre 2026) */
-const PRIX_REF={objectif:{smart:8613,line:3914}, reseau:{label:"oct.", smart:8660, line:3865}};
+const PRIX_REF={objectif:{smart:8613,line:3914}, reseau:{label:"nov.", smart:8515, line:3851}};   /* réseau : bilan de novembre du directeur (03/12) */
 function renderPrix(){
   const box=document.getElementById("prixBox"); if(!box) return;
   const grpOf=list=>m=>{ const l=list.filter(s=>s.ht && s.modele===m); const sum=l.reduce((a,s)=>a+s.ht,0); return l.length?sum/l.length:0; };
