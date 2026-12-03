@@ -664,7 +664,7 @@
       <!-- podium du mois -->
       <div class="pod card reveal tile w2" id="pod-month">
         <div class="pod-t"><svg class="i"><use href="#i-calendar"/></svg>Podium du mois — Novembre (clos)</div>
-        <div class="pod-s">% objectif novembre · tableau réseau du <span class="res-date"></span> · toi : 12/12 (Quint et les ventes du 30/11 pas encore dans le tableau)</div>
+        <div class="pod-s">% objectif novembre · résultat final (tableau réseau du <span class="res-date"></span>)</div>
         <div class="pod-row" data-podium="mois"></div>
         <div class="pod-me"></div>
       </div>
@@ -797,7 +797,7 @@
 
     <div class="pod card reveal tile" id="pod-chal">
       <div class="pod-t"><svg class="i"><use href="#i-flame"/></svg>Podium — Challenge Novembre-Décembre</div>
-      <div class="pod-s">% objectif du challenge · cumul novembre (tableau réseau du <span class="res-date"></span>) · toi : 12/12</div>
+      <div class="pod-s">% objectif du challenge · cumul novembre (tableau réseau du <span class="res-date"></span>)</div>
       <div class="pod-row" data-podium="chal" style="max-width:560px; margin:0 auto;"></div>
       <div class="pod-me"></div>
     </div>
@@ -901,7 +901,7 @@
         <div class="panel-h"><span class="dot" style="background:var(--purple);box-shadow:0 0 8px var(--purple)"></span><h3>Lecture rapide</h3></div>
         <ul class="read stagger">
           <li>Cumul 2026 à <b><span data-stat="annee.pct"></span> %</b> de l'objectif (<span data-stat="annee.n"></span>/<span data-stat="annee.obj"></span>, décembre démarré) — objectif de décembre <b>provisoire (13)</b> en attendant le tableau du directeur · travail du 1ᵉʳ au 21/12 (15 jours), congés de fin d'année du 22 au 31/12.</li>
-          <li>Novembre clos à <b>100 % (12/12)</b> malgré 6 jours de congés · <b>2 205 €</b> de commissions · 1ᵉʳ ex æquo avec Dubuisson au tableau du 27/11 · remise moyenne 6,8 % · Smart 8 503 € HT · 86 010 € HT signés · cumul annuel pile à l'objectif (154/154) au 30/11.</li>
+          <li>Novembre clos à <b>100 % (12/12)</b> malgré 6 jours de congés · <b>2 205 €</b> de commissions · ratio V/R1 <b>48 %</b> (tableau final) · remise moyenne 6,8 % · Smart 8 503 € HT · 86 010 € HT signés · cumul annuel pile à l'objectif (154/154) au 30/11.</li>
           <li>Octobre clos à <b>132 % (25/19)</b> · <b>1ᵉʳ du réseau</b> · ratio V/R1 <b>63 %</b> · <b>6 750 €</b> de commissions · meilleur mois de l'année.</li>
           <li>Challenge Septembre-Octobre terminé à <b>105 % (40/38)</b> · qualifié avec Dubuisson, Mongin et Milson · <b>prime 1 100 €</b> (2ᵉ montant du réseau) : V2O 2ᵉ (51 %) 400 € · volume courant 4ᵉ 200 € · ventes directes 1ᵉʳ (17) 500 €.</li>
           <li>Bilan réseau de novembre (directeur, 03/12) : <b>264 ventes / 318 (83 %)</b> · taux de transfo 43 % (objectif 44 %) · 613 RDV / 746 (82 %) · subventions 21 % des ventes (toi 25 %, 3/12) · <b>tu fais partie des 7 commerciaux à l'objectif</b> avec Franck, Cyrille, Didier, Valérie, David et Guillaume.</li>
@@ -937,7 +937,7 @@ const m2026=[
   {m:"Juillet",v:7,o:11,p:64,r:28},{m:"Août",v:13,o:14,p:93,r:47},   /* 14 → 13 : Chattou retirée le 02/11 */
   {m:"Septembre",v:15,o:19,p:79,r:39},   /* clos le 30/09 (2 annulations Bellion déduites) — ratio V/R1 déduit du tableau final : challenge 51 % (40 ventes) et octobre 63 % (25 ventes) */
   {m:"Octobre",v:25,o:19,p:132,r:63},   /* clos le 31/10 — tableau réseau final : 25/19, ratio V/R1 63 % */
-  {m:"Novembre",v:12,o:12,p:100,r:41},   /* clos le 30/11 — 12/12 · ratio V/R1 PROVISOIRE (tableau du 27/11 à 9 ventes) → à corriger avec le tableau final */
+  {m:"Novembre",v:12,o:12,p:100,r:48},   /* clos le 30/11 — tableau réseau final : 12/12, ratio V/R1 48 % */
 ];
 /* progression cumul YTD %, juin en cours */
 const heroPts=[{m:"Janv.",y:88},{m:"Févr.",y:94},{m:"Mars",y:92},{m:"Avril",y:97},{m:"Mai",y:106},{m:"Juin",y:104},{m:"Juil.",y:99},{m:"Août",y:98},{m:"Sept.",y:95},{m:"Oct.",y:100},{m:"Nov.",y:100},{m:"Déc.",y:0,live:true}]; /* Déc. : calculé automatiquement (STATS) */
@@ -1093,21 +1093,21 @@ heroPts[heroPts.length-1].y=STATS.annee.pct;
 })();
 /* ===== Podiums réseau : données des autres commerciaux (tableau réseau) + MES compteurs à moi =====
    Mettre à jour RESEAU à chaque nouveau tableau (ma propre ligne est ignorée : ce sont mes compteurs qui comptent). */
-const RESEAU={date:"27/11 (soir)", final:true, ratioMoi:44,
-  me:{mois:[12,12], chal:[12,12]},   /* novembre clos : mes résultats figés (12/12) — le tableau (envoyé le 27/11) m'en compte 9 : Quint (27/11) et les 2 ventes du 30/11 pas encore saisies — repasser final:false au 1er tableau de décembre */
+const RESEAU={date:"30/11", final:true, ratioMoi:44,
+  me:{mois:[12,12], chal:[12,12]},   /* novembre clos : résultats figés, identiques au tableau final (12/12) — repasser final:false au 1er tableau de décembre */
   subvMois:{label:"novembre", ventes:salesNov, reseau:21},   /* bilan du directeur (03/12) : 21 % des 264 ventes réseau issues des subventions */
   reps:[
-  /* TABLEAU RÉSEAU NOVEMBRE (W45–W48, envoyé le 27/11 par le directeur) — nom, novembre [ventes,obj], challenge nov-déc [ventes,obj], année [ventes,obj], ratio V/R1 cumul % */
-  ["Franck Abgrall",[14,17],[14,17],[124,165],38], ["Pascal Clivio",[9,17],[9,17],[114,176],33],
-  ["Cyrille Mongin",[17,17],[17,17],[170,168],42], ["Didier Milson",[15,16],[15,16],[172,171],42],
-  ["Fabrice Leroy",[12,17],[12,17],[117,172],40], ["Vincent Bergey",[10,15],[10,15],[123,177],42],
-  ["Jean Louis Amar",[8,17],[8,17],[96,167],32], ["Patrice Arnal",[13,17],[13,17],[107,180],31],
-  ["Valérie Bauge",[7,14],[7,14],[83,160],29], ["David Puchois",[17,17],[17,17],[167,167],46],
-  ["Safia Mehaya",[12,17],[12,17],[75,140],34], ["Elizabeth Bonnot",[9,17],[9,17],[107,170],30],
-  ["Guillaume Dubuisson",[16,15],[16,15],[175,163],50], ["Yoann Granger",[8,15],[8,15],[107,171],32],
-  ["Simon Pagnoni",[10,15],[10,15],[105,171],35], ["Jerome Gatien",[5,15],[5,15],[79,163],34],
-  ["Romain Manci",[9,15],[9,15],[104,168],42], ["Bakhti Rouahi",[13,17],[13,17],[140,167],45],
-  ["Julien Legay",[3,17],[3,17],[79,179],24]
+  /* TABLEAU FINAL DE NOVEMBRE — nom, novembre [ventes,obj], challenge nov-déc [ventes,obj], année [ventes,obj], ratio V/R1 cumul % */
+  ["Franck Abgrall",[18,16],[18,16],[128,164],39], ["Pascal Clivio",[9,17],[9,17],[114,176],33],
+  ["Cyrille Mongin",[19,17],[19,17],[172,168],42], ["Didier Milson",[18,16],[18,16],[175,171],42],
+  ["Fabrice Leroy",[13,17],[13,17],[118,172],40], ["Vincent Bergey",[12,15],[12,15],[125,177],42],
+  ["Jean Louis Amar",[8,17],[8,17],[96,167],31], ["Patrice Arnal",[14,17],[14,17],[108,180],31],
+  ["Valérie Bauge",[14,14],[14,14],[90,160],30], ["David Puchois",[21,17],[21,17],[171,167],46],
+  ["Safia Mehaya",[16,17],[16,17],[79,140],35], ["Elizabeth Bonnot",[14,17],[14,17],[112,170],31],
+  ["Guillaume Dubuisson",[17,15],[17,15],[176,163],49], ["Yoann Granger",[11,15],[11,15],[110,171],32],
+  ["Simon Pagnoni",[13,15],[13,15],[108,171],36], ["Jerome Gatien",[5,15],[5,15],[79,163],33],
+  ["Romain Manci",[10,15],[10,15],[105,168],41], ["Bakhti Rouahi",[16,17],[16,17],[143,167],45],
+  ["Julien Legay",[4,17],[4,17],[80,179],24]
 ]};
 (function renderPodiums(){
   document.querySelectorAll(".res-date").forEach(n=>n.textContent=RESEAU.date);
