@@ -15,9 +15,16 @@ Article à envoyer aux clients : logiadapt.fr/ma-prime-adapt/ma-prime-adapt-quel
 | 5 | 58 323 € | 70 999 € |
 | Par personne en plus | + 7 335 € | + 8 930 € |
 
-## Hors Île-de-France (seul repère connu)
+## Hors Île-de-France (toutes les autres régions)
 
-- Couple (2 personnes), « modeste » : 33 556 €
+| Personnes dans le foyer | Très modeste (aide 70 %) | Modeste (aide 50 %) |
+|---|---|---|
+| 1 | 17 898 € | 22 945 € |
+| 2 | 26 175 € | 33 556 € |
+| 3 | 31 481 € | 40 354 € |
+| 4 | 36 775 € | 47 144 € |
+| 5 | 42 093 € | 53 961 € |
+| Par personne en plus | + 5 310 € | + 6 802 € |
 
 ## À faire en janvier 2027
 
