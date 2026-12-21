@@ -1040,7 +1040,7 @@ const salesNov=[
   {client:"Da Mota Vieira Esteves", floors:1, r1:false, payment:"direct", remise:7.54, modele:"smart", ht:8815.17, date:"2026-11-30"}, /* VOF-291248 — BDC signé le 30/11 (annule et remplace : cliente finalement non éligible aux subventions, nouveau prix) · 9 300 € TTC · acompte 30 % chèque 2 790 € + prélèvement 3x · R2 · 1 étage · TTC cat. 10 544,73 − mesures 450 − remise suppl. 794,73 = 9 300 € TTC */
 ]; /* novembre CLOS : 12/12 (100 %) · 2 205 € de commissions */
 const salesDec=[
-  /* même format : {client, floors, r1, payment, remise, modele:"smart"|"line"|"two", ht, date:"2026-12-JJ"} */
+  /* même format : {client, floors, r1, payment, remise, modele:"smart"|"line"|"two", ht, date:"2026-12-JJ"} — ajouter c6020:true pour un Smart en configuration 6020 (commission plafonnée à 100 €) */
   {client:"Lallet", floors:1, r1:true, payment:"direct", remise:5.55, modele:"two", ht:9004.74, date:"2026-12-01"}, /* VOF-291558 (devis 01/12) — Otolift TWO, extérieur : niveau de la rue → porte d'entrée (Rosoy-en-Multien, 60) · R1 · chèque 100 % à l'installation · TTC cat. 10 534,17 − mesures 450 − remise suppl. 584,17 = 9 500 € TTC */
   {client:"Bouny", floors:1, r1:false, payment:"direct", remise:0, modele:"smart", ht:9452.50, date:"2026-12-01"}, /* VOF-271142 (confirmation 01/12) — RDC → 1er avec palier intermédiaire (Presles, 95) · R2 · chèque 100 % à l'installation · prix catalogue plein : 9 972,39 € TTC, aucune remise (ni mesures ni supplémentaire) */
   {client:"Goncalves", floors:1, r1:true, payment:"direct", remise:7.65, modele:"line", ht:4246.45, date:"2026-12-02"}, /* VOF-292141 (devis 02/12) — RDC → 1er, rail relevable électrique (Cergy, 95) · R1 · chèque 100 % à l'installation · TTC cat. 4 959,56 − mesures 100 − remise suppl. 379,56 = 4 480 € TTC */
@@ -1841,7 +1841,10 @@ function commissionData(sales){
   sales.forEach((s,i)=>{
     /* remise null = non connue (au-delà du seuil) → pas de bonus, exclue de la moyenne */
     const known=s.remise!=null;
-    const pos=i+1, base=baseRate(pos)*s.floors, dBonus=s.r1?10:0, rBonus=known?remiseBonusTable(s.remise):0;
+    const pos=i+1;
+    let base=baseRate(pos)*s.floors, dBonus=s.r1?10:0, rBonus=known?remiseBonusTable(s.remise):0;
+    /* Configuration 6020 (test déc. 2026 → mars 2027) : commission plafonnée à 100 € quel que soit le rang, mais la vente compte dans le compteur */
+    if(s.c6020){ base=Math.min(base,100); dBonus=Math.min(dBonus,100-base); rBonus=Math.min(rBonus,100-base-dBonus); }
     const c=base+dBonus+rBonus;
     total+=c; remiseBonusTotal+=rBonus; if(known){ remiseSum+=s.remise; remiseN++; }
     if(s.r1){r1Bonus+=dBonus; r1Count++;}
