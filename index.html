@@ -663,8 +663,8 @@
 
       <!-- podium du mois -->
       <div class="pod card reveal tile w2" id="pod-month">
-        <div class="pod-t"><svg class="i"><use href="#i-calendar"/></svg>Podium du mois — Novembre (clos)</div>
-        <div class="pod-s">% objectif novembre · résultat final (tableau réseau du <span class="res-date"></span>)</div>
+        <div class="pod-t"><svg class="i"><use href="#i-calendar"/></svg>Podium du mois — Décembre</div>
+        <div class="pod-s">% objectif décembre · réseau au <span class="res-date"></span> · toi en direct</div>
         <div class="pod-row" data-podium="mois"></div>
         <div class="pod-me"></div>
       </div>
@@ -797,7 +797,7 @@
 
     <div class="pod card reveal tile" id="pod-chal">
       <div class="pod-t"><svg class="i"><use href="#i-flame"/></svg>Podium — Challenge Novembre-Décembre</div>
-      <div class="pod-s">% objectif du challenge · cumul novembre (tableau réseau du <span class="res-date"></span>)</div>
+      <div class="pod-s">% objectif du challenge Nov.-Déc. · réseau au <span class="res-date"></span> · toi en direct</div>
       <div class="pod-row" data-podium="chal" style="max-width:560px; margin:0 auto;"></div>
       <div class="pod-me"></div>
     </div>
@@ -1106,21 +1106,21 @@ heroPts[heroPts.length-1].y=STATS.annee.pct;
 })();
 /* ===== Podiums réseau : données des autres commerciaux (tableau réseau) + MES compteurs à moi =====
    Mettre à jour RESEAU à chaque nouveau tableau (ma propre ligne est ignorée : ce sont mes compteurs qui comptent). */
-const RESEAU={date:"30/11", final:true, ratioMoi:44,
-  me:{mois:[12,12], chal:[12,12]},   /* novembre clos : résultats figés, identiques au tableau final (12/12) — repasser final:false au 1er tableau de décembre */
+const RESEAU={date:"27/12 (W52)", final:false, ratioMoi:43,
+  me:{mois:[12,12], chal:[12,12]},   /* utilisé seulement si final:true (mois clos) — sinon mes compteurs en direct */
   subvMois:{label:"novembre", ventes:salesNov, reseau:21},   /* bilan du directeur (03/12) : 21 % des 264 ventes réseau issues des subventions */
   reps:[
-  /* TABLEAU FINAL DE NOVEMBRE — nom, novembre [ventes,obj], challenge nov-déc [ventes,obj], année [ventes,obj], ratio V/R1 cumul % */
-  ["Franck Abgrall",[18,16],[18,16],[128,164],39], ["Pascal Clivio",[9,17],[9,17],[114,176],33],
-  ["Cyrille Mongin",[19,17],[19,17],[172,168],42], ["Didier Milson",[18,16],[18,16],[175,171],42],
-  ["Fabrice Leroy",[13,17],[13,17],[118,172],40], ["Vincent Bergey",[12,15],[12,15],[125,177],42],
-  ["Jean Louis Amar",[8,17],[8,17],[96,167],31], ["Patrice Arnal",[14,17],[14,17],[108,180],31],
-  ["Valérie Bauge",[14,14],[14,14],[90,160],30], ["David Puchois",[21,17],[21,17],[171,167],46],
-  ["Safia Mehaya",[16,17],[16,17],[79,140],35], ["Elizabeth Bonnot",[14,17],[14,17],[112,170],31],
-  ["Guillaume Dubuisson",[17,15],[17,15],[176,163],49], ["Yoann Granger",[11,15],[11,15],[110,171],32],
-  ["Simon Pagnoni",[13,15],[13,15],[108,171],36], ["Jerome Gatien",[5,15],[5,15],[79,163],33],
-  ["Romain Manci",[10,15],[10,15],[105,168],41], ["Bakhti Rouahi",[16,17],[16,17],[143,167],45],
-  ["Julien Legay",[4,17],[4,17],[80,179],24]
+  /* TABLEAU RÉSEAU DÉCEMBRE (W49–W52, envoyé le 29/12) — nom, décembre [ventes,obj], challenge nov-déc [ventes,obj], année [ventes,obj], ratio V/R1 cumul % */
+  ["Franck Abgrall",[10,11],[28,27],[138,175],39], ["Pascal Clivio",[14,14],[25,31],[130,190],35],
+  ["Cyrille Mongin",[15,15],[34,32],[187,183],42], ["Didier Milson",[13,15],[31,31],[188,186],42],
+  ["Fabrice Leroy",[11,11],[24,28],[129,183],41], ["Vincent Bergey",[11,12],[23,27],[136,189],42],
+  ["Jean Louis Amar",[8,15],[16,32],[104,182],31], ["Patrice Arnal",[8,16],[22,33],[116,196],31],
+  ["Valérie Bauge",[9,14],[23,28],[99,174],30], ["David Puchois",[15,15],[36,32],[186,182],47],
+  ["Safia Mehaya",[9,12],[25,29],[88,152],37], ["Elizabeth Bonnot",[11,13],[26,30],[124,183],33],
+  ["Guillaume Dubuisson",[11,15],[28,30],[187,178],48], ["Yoann Granger",[11,11],[22,26],[121,182],33],
+  ["Simon Pagnoni",[2,15],[15,30],[110,186],35], ["Jerome Gatien",[4,15],[9,30],[83,178],32],
+  ["Romain Manci",[11,16],[21,31],[116,184],42], ["Bakhti Rouahi",[15,15],[31,32],[158,182],46],
+  ["Julien Legay",[6,19],[10,36],[86,198],26]
 ]};
 (function renderPodiums(){
   document.querySelectorAll(".res-date").forEach(n=>n.textContent=RESEAU.date);
