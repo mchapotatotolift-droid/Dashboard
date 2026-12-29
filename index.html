@@ -1106,11 +1106,11 @@ heroPts[heroPts.length-1].y=STATS.annee.pct;
 })();
 /* ===== Podiums réseau : données des autres commerciaux (tableau réseau) + MES compteurs à moi =====
    Mettre à jour RESEAU à chaque nouveau tableau (ma propre ligne est ignorée : ce sont mes compteurs qui comptent). */
-const RESEAU={date:"27/12 (W52)", final:false, ratioMoi:43,
+const RESEAU={date:"≈ 23/12 (début W52)", final:false, ratioMoi:43,
   me:{mois:[12,12], chal:[12,12]},   /* utilisé seulement si final:true (mois clos) — sinon mes compteurs en direct */
   subvMois:{label:"novembre", ventes:salesNov, reseau:21},   /* bilan du directeur (03/12) : 21 % des 264 ventes réseau issues des subventions */
   reps:[
-  /* TABLEAU RÉSEAU DÉCEMBRE (W49–W52, envoyé le 29/12) — nom, décembre [ventes,obj], challenge nov-déc [ventes,obj], année [ventes,obj], ratio V/R1 cumul % */
+  /* TABLEAU RÉSEAU DÉCEMBRE (W49–début W52, envoyé vers le 23/12 — Bouny comptée 2 fois en W49 par erreur) — nom, décembre [ventes,obj], challenge nov-déc [ventes,obj], année [ventes,obj], ratio V/R1 cumul % */
   ["Franck Abgrall",[10,11],[28,27],[138,175],39], ["Pascal Clivio",[14,14],[25,31],[130,190],35],
   ["Cyrille Mongin",[15,15],[34,32],[187,183],42], ["Didier Milson",[13,15],[31,31],[188,186],42],
   ["Fabrice Leroy",[11,11],[24,28],[129,183],41], ["Vincent Bergey",[11,12],[23,27],[136,189],42],
